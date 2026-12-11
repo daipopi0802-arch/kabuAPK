@@ -1,0 +1,5 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keepclassmembers class kotlinx.serialization.json.** { *; }
+-keepclassmembers class com.kabu.stocktracker.data.remote.** { *; }
+-keepclassmembers class com.kabu.stocktracker.data.model.** { *; }
